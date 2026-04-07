@@ -1,0 +1,294 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shashank Wali | DevOps Portfolio</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --surface: #111827;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --border: rgba(148, 163, 184, 0.3);
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: radial-gradient(circle at top, rgba(56, 189, 248, 0.15), transparent 30%),
+                  radial-gradient(circle at 80% 10%, rgba(16, 185, 129, 0.12), transparent 20%),
+                  var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    header {
+      padding: 3rem 1.5rem 1.5rem;
+      max-width: 1080px;
+      margin: 0 auto;
+    }
+    .hero {
+      display: grid;
+      gap: 1.25rem;
+      padding: 2rem;
+      border: 1px solid var(--border);
+      border-radius: 28px;
+      background: rgba(15, 23, 42, 0.88);
+    }
+    .hero h1 {
+      margin: 0;
+      font-size: clamp(2.5rem, 5vw, 4rem);
+      letter-spacing: -0.05em;
+    }
+    .hero p {
+      margin: 1rem 0 0;
+      max-width: 720px;
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+    .section {
+      max-width: 1080px;
+      margin: 2rem auto;
+      padding: 1rem 1.5rem;
+    }
+    .section h2 {
+      margin-top: 0;
+      font-size: 1.85rem;
+      letter-spacing: -0.04em;
+      color: #f8fafc;
+    }
+    .section p,
+    .section li {
+      color: var(--muted);
+    }
+    .grid {
+      display: grid;
+      gap: 1.5rem;
+    }
+    .skills,
+    .projects,
+    .details {
+      display: grid;
+      gap: 1rem;
+    }
+    .card {
+      padding: 1.5rem;
+      border-radius: 24px;
+      background: rgba(15, 23, 42, 0.95);
+      border: 1px solid var(--border);
+    }
+    .card h3 {
+      margin: 0 0 1rem;
+      color: #ffffff;
+    }
+    .tag-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+    .tag-list li {
+      background: rgba(56, 189, 248, 0.12);
+      color: #cbd5e1;
+      padding: 0.65rem 0.95rem;
+      border-radius: 999px;
+      font-size: 0.95rem;
+    }
+    .project-item {
+      display: grid;
+      gap: 0.75rem;
+    }
+    .project-item strong {
+      color: #ffffff;
+    }
+    .project-item p {
+      margin: 0;
+    }
+    .detail-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 0.65rem;
+    }
+    .detail-list li {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 1rem 1.2rem;
+    }
+    .contact {
+      display: grid;
+      gap: 1rem;
+    }
+    .contact a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    footer {
+      text-align: center;
+      padding: 2rem 1.5rem 3rem;
+      color: var(--muted);
+    }
+    @media (min-width: 840px) {
+      .grid-2 {
+        grid-template-columns: 1.2fr 0.8fr;
+      }
+      .grid-3 {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <section class="hero">
+      <div>
+        <p style="margin:0;color:#38bdf8;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;">Shashank Wali</p>
+        <h1>DevOps Engineer in Training | B.Tech ECE</h1>
+        <p>
+          I am a B.Tech student in Electronics & Communication Engineering with a strong focus on DevOps automation,
+          CI/CD pipelines, infrastructure as code, and reliable delivery workflows. I build end-to-end deployment solutions
+          using Jenkins, Git, Docker, Kubernetes, AWS, and modern automation practices.
+        </p>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section class="section grid grid-2">
+      <div class="card">
+        <h2>Professional Summary</h2>
+        <p>
+          Practical experience designing and implementing DevOps workflows for build, test, packaging, and deployment.
+          Passionate about continuous integration, container orchestration, system reliability, and improving developer productivity.
+          I build solutions that reduce manual effort, accelerate release cycles, and maintain high quality across distributed systems.
+        </p>
+      </div>
+      <div class="card contact">
+        <h2>Contact</h2>
+        <ul class="detail-list">
+          <li><strong>Email:</strong> <a href="mailto:shashigwali@gmail.com">shashigwali@gmail.com</a></li>
+          <li><strong>Location:</strong> India</li>
+          <li><strong>Degree:</strong> B.Tech in Electronics & Communication Engineering</li>
+          <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/shashank-wali" target="_blank" rel="noreferrer">linkedin.com/in/shashank-wali</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="card">
+        <h2>Core Skills</h2>
+        <ul class="tag-list skills">
+          <li>CI/CD Pipeline Design</li>
+          <li>Jenkins Automation</li>
+          <li>Docker Containers</li>
+          <li>Kubernetes Deployment</li>
+          <li>Infrastructure as Code</li>
+          <li>Terraform / Ansible</li>
+          <li>AWS Cloud Services</li>
+          <li>Git / GitHub</li>
+          <li>Linux Shell</li>
+          <li>Monitoring & Logging</li>
+          <li>Build Tools: Maven, Gradle</li>
+          <li>Release Management</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="card projects">
+        <h2>Selected Projects</h2>
+        <div class="project-item">
+          <strong>CI/CD Pipeline Implementation</strong>
+          <p>
+            Built automated CI/CD pipelines using Jenkins for source code checkout, build, test, artifact packaging,
+            and deployment to staging environments. Integrated unit tests, code quality checks, and deployment approval gates.
+          </p>
+        </div>
+        <div class="project-item">
+          <strong>Jenkins Distribution and Pipeline Scaling</strong>
+          <p>
+            Configured Jenkins master-agent architecture for distributed pipeline execution. Enabled parallel jobs,
+            resource-efficient builds, and faster delivery for multiple development branches.
+          </p>
+        </div>
+        <div class="project-item">
+          <strong>Containerization and Orchestration</strong>
+          <p>
+            Containerized applications with Docker and deployed workloads to Kubernetes clusters. Managed container images,
+            service discovery, and deployment rollouts with zero downtime.
+          </p>
+        </div>
+        <div class="project-item">
+          <strong>Infrastructure as Code with Terraform</strong>
+          <p>
+            Automated infrastructure provisioning for cloud environments using Terraform. Created repeatable, versioned
+            infrastructure definitions for networking, compute, and storage resources.
+          </p>
+        </div>
+        <div class="project-item">
+          <strong>Monitoring, Alerts, and Reliability</strong>
+          <p>
+            Implemented monitoring and logging workflows for system health checks, application metrics, and alert notifications.
+            Focused on reliability improvements and root cause visibility for production-like systems.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section grid grid-2">
+      <div class="card">
+        <h2>Education & Training</h2>
+        <ul class="detail-list">
+          <li><strong>B.Tech in Electronics & Communication Engineering</strong><br>Current student with coursework in digital systems, signal processing, microprocessors, and communications.</li>
+          <li><strong>DevOps Training Program</strong><br>Completed a hands-on DevOps certification covering CI/CD, Jenkins, Docker, Kubernetes, cloud services, and automated deployments.</li>
+          <li><strong>Key Learning Areas</strong><br>Continuous integration, version control, automation scripts, container platforms, infrastructure provisioning, and deployment pipelines.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2>Resume + LinkedIn Strengths</h2>
+        <ul class="detail-list">
+          <li>Use a strong headline: <strong>DevOps Engineer | CI/CD | Jenkins | Docker | Kubernetes</strong></li>
+          <li>Highlight achievements with numbers: reduced build time, improved deployment frequency, automated regression testing.</li>
+          <li>Mention tools and frameworks clearly: Jenkins, Docker, Kubernetes, Terraform, AWS, Git, Linux.</li>
+          <li>Show project impact: faster releases, reliable deployments, improved team collaboration, infrastructure automation.</li>
+          <li>Keep skills relevant to roles in DevOps, cloud engineering, site reliability engineering, and automation engineering.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="card">
+        <h2>Career Development Notes</h2>
+        <ul class="detail-list">
+          <li>
+            Build a resume summary that states your degree, your DevOps specialization, and the value you bring: automation, delivery speed, and reliability.
+          </li>
+          <li>
+            Add a LinkedIn summary that tells your story: B.Tech student, DevOps practitioner, project builder, and continuous learner.
+          </li>
+          <li>
+            List real projects under experience or training with the problem, the solution, and the result.
+          </li>
+          <li>
+            Use strong action verbs: architected, automated, deployed, optimized, configured, integrated, maintained.
+          </li>
+          <li>
+            Mention certifications, training milestones, and any internships, hackathons, or team projects related to DevOps or ECE.
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Portfolio created for Shashank Wali. Use this page as the basis for your resume and LinkedIn profile updates.</p>
+  </footer>
+</body>
+</html>
